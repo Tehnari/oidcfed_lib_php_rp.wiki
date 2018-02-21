@@ -22,7 +22,7 @@ Acest proiect reprezintă o tentativă de creare a Relying Party (RP) cu utiliza
 limbajul/platforma PHP. Este în elaborare și la moment nu este recomandat pentru
 a fi utilizat în producție. Dar puteți să încercați acest proiect (cod sursă)
 și să transmite-ți patch-uri cu modificările dorite, sau pentru înlătrurarea
-erorilor depistate. Da și desigur puteți să utilizați ca bază pentru proiectele
+erorilor depistate. Da și desigur puteți să utilizați ca o bază pentru proiectele
 Dvoastră.
 
 
