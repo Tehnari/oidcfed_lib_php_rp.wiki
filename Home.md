@@ -23,7 +23,7 @@ limbajul/platforma PHP. Este în elaborare și la moment nu este recomandat pent
 a fi utilizat în producție. Dar puteți să încercați acest proiect (cod sursă)
 și să transmite-ți patch-uri cu modificările dorite, sau pentru înlătrurarea
 erorilor depistate. Da și desigur puteți să utilizați ca bază pentru proiectele
-dvoastră.
+Dvoastră.
 
 
 ---
